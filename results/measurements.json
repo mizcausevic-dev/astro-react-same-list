@@ -1,0 +1,36 @@
+{
+  "Astro static HTML": {
+    "path": "dist/astro/index.html",
+    "raw": 229,
+    "gzip": 184,
+    "sha256": "f0238bd4a8aeb4d8b78f5a749400c29c9daa06684795199e6ebf5f2fa0b66107"
+  },
+  "React static HTML": {
+    "path": "dist/react-static/index.html",
+    "raw": 230,
+    "gzip": 186,
+    "sha256": "2885490108eb3ef21a380a5e13a85146d8d5763d47efe72d3a6f4b7826d414b2"
+  },
+  "React client HTML": {
+    "path": "dist/react-client/index.html",
+    "raw": 170,
+    "gzip": 148,
+    "sha256": "dc8dadcb4f8251d746c8c88b23604a044959f67d94c1cb0bcaf1afa373d23a5a"
+  },
+  "React client app.js": {
+    "path": "dist/react-client/app.js",
+    "raw": 212040,
+    "gzip": 65630,
+    "sha256": "bf9e12f6ffa04d1d903177bac2295dfa9fa015dc890f2d22df35ec88fe9ec0bd"
+  },
+  "Astro HTML plus button": {
+    "path": "dist/astro/button/index.html",
+    "raw": 457,
+    "gzip": 320,
+    "sha256": "dcc3108023efba39c5711cda59cbda476fff97f211a0f2812930c1f5fc80ef7a"
+  },
+  "React client total": {
+    "raw": 212210,
+    "gzip": 65778
+  }
+}

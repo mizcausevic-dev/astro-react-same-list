@@ -1,0 +1,22 @@
+{
+  "name": "astro-react-same-list",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The same three-item list built with Astro, React static markup, and React client rendering, with every output measured.",
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "measure": "node scripts/measure.mjs",
+    "check": "node scripts/check-dom.mjs",
+    "sourcemap-check": "bash scripts/sourcemap-check.sh",
+    "verify": "bash scripts/verify.sh"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "astro": "7.4.5",
+    "bun": "1.4.5",
+    "jsdom": "31.0.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}

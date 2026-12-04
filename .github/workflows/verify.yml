@@ -1,0 +1,19 @@
+name: verify
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rebuild-and-compare:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.22.3
+      - run: node -v && npm -v && gzip --version | head -1
+      - run: npm ci --no-audit --no-fund
+      - run: npm run verify
