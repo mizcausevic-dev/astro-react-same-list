@@ -1,7 +1,7 @@
 # The same list in Astro and React, rendered three ways
 
 Fixtures and measurements behind the Medium article
-[The Same List in Astro and React, Rendered Three Ways](https://medium.com/@mizcausevic/0d97c4bcf65b).
+[The Same List in Astro and React, Rendered Three Ways](https://medium.com/p/0d97c4bcf65b).
 
 One page shows a heading, a fixed timestamp and three list items. It is built four ways:
 
